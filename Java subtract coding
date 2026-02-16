@@ -1,0 +1,16 @@
+public class SubtractionExample {
+    public static void main(String[] args) {
+        int cookiesInJar = 50;
+        int cookiesEaten = 12;
+        
+        int cookiesLeft = cookiesInJar - cookiesEaten;
+        
+        System.out.println("Total Cookies: " + cookiesInJar);
+        System.out.println("Cookies Eaten: " + cookiesEaten);
+        System.out.println("Remaining: " + cookiesLeft);
+    }
+}
+output -38
+​Total Cookies: 50
+Cookies Eaten: 12
+Remaining: 38
